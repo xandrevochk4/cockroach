@@ -1,0 +1,73 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="Nc1[f-zw[1+t=-_2waOv" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="k{RlarbMx6dti0wC9n_p"><field name="LEDS">`
+        # . . . # 
+        . # # # . 
+        # # # # # 
+        . # # # . 
+        # . . . #
+        `</field></block></statement></block><block type="device_gesture_event" id="M.royo{U,7),plQ^I=k/" x="909" y="86"><field name="NAME">Gesture.Shake</field><statement name="HANDLER"><block type="music_playable_play" id="1`)4J:UE,)][[J_YcFv."><field name="playbackMode">music.PlaybackMode.LoopingInBackground</field><value name="toPlay"><shadow type="soundExpression_createSoundExpression" id="2G*MZ[sNf~a1|^5;`cA0"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="3" _input_init="true"></mutation><field name="waveShape">WaveShape.Sine</field><field name="effect">SoundExpressionEffect.None</field><field name="interpolation">InterpolationCurve.Linear</field><value name="startFrequency"><shadow type="math_number_minmax" id="hu*^=zHPJLvhOKP/.q^g"><mutation min="0" max="5000" label="StartFrequency" precision="0"></mutation><field name="SLIDER">5000</field></shadow></value><value name="endFrequency"><shadow type="math_number_minmax" id="x#(~?B$n5;.t5Fjq%7TL"><mutation min="0" max="5000" label="EndFrequency" precision="0"></mutation><field name="SLIDER">0</field></shadow></value><value name="duration"><shadow type="math_number_minmax" id="5w1KoL:m_ln-w^.C=%{i"><mutation min="1" max="9999" label="Duration" precision="0"></mutation><field name="SLIDER">500</field></shadow></value><value name="startVolume"><shadow type="math_number_minmax" id="8BnC9l?a-z]dMtErnHN/"><mutation min="0" max="255" label="StartVolume" precision="0"></mutation><field name="SLIDER">255</field></shadow></value><value name="endVolume"><shadow type="math_number_minmax" id="-%]W,80aSB6,d7IM*$%h"><mutation min="0" max="255" label="EndVolume" precision="0"></mutation><field name="SLIDER">0</field></shadow></value></shadow></value><next><block type="basic_show_icon" id="|@6D_^MW+#:3OzX3xuTq"><field name="i">IconNames.Sad</field><next><block type="basic_show_icon" id="616M0S:o0z0I1xpY}Y!h"><field name="i">IconNames.Confused</field><next><block type="device_show_leds" id="QCrCn,#u+~vS~,]IK%S,"><field name="LEDS">`
+        . # . # . 
+        . # # # # 
+        # # # # # 
+        # # # # . 
+        . # . # .
+        `</field><next><block type="device_show_leds" id="g?rZ3W``7zN:n:iJw8]9"><field name="LEDS">`
+        . . # . # 
+        . # # # . 
+        # # # # . 
+        . # # # # 
+        # . # . .
+        `</field></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="EWC3cq*LRL^4zE*iS1,[" x="271" y="132"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="music_playable_play_default_bkg" id="H7RL4R+hS1GKIeQsP0=Z"><field name="playbackMode">music.PlaybackMode.InBackground</field><value name="toPlay"><shadow type="device_builtin_melody_playable" id="Q1h=q9R07rXsV^341MbL"><field name="melody">Melodies.Entertainer</field></shadow></value><next><block type="device_print_message" id="ipFCxQCn]sEuRGes|0?R"><value name="text"><shadow type="text" id="_I=nfn*)i@C;oAXnkU-/"><field name="TEXT">Yum!</field></shadow></value><next><block type="controls_repeat_ext" id=",PW*WB9U8zq1iM:yMv2/"><value name="TIMES"><shadow type="math_whole_number" id="lbJVWnL#D8.^i}+AMo5s"><field name="NUM">4</field></shadow></value><statement name="DO"><block type="device_show_leds" id="ZT7H$Vyw}pL!4gVwS/jm"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        . # # # . 
+        # # # # # 
+        . # . # .
+        `</field><next><block type="device_show_leds" id="bK)HFZMKf{SOp;^!l`E5"><field name="LEDS">`
+        # . # . # 
+        . # # # . 
+        # # # # # 
+        . # # # . 
+        # . . . #
+        `</field><next><block type="device_show_leds" id=":Upwg3;vk:rNA_2~J#|i"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        . # # # . 
+        # # # # # 
+        . # . # .
+        `</field><next><block type="device_show_leds" id="McSw-Im#C@(:-3N/C`9a"><field name="LEDS">`
+        # . # . # 
+        . # # # . 
+        # # # # # 
+        . # # # . 
+        # . . . #
+        `</field></block></next></block></next></block></next></block></statement></block></next></block></next></block></statement></block><block type="device_button_event" id="er6!)x4M)xhcz.7(u=fM" x="609" y="305"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="music_playable_play" id="rvR=naW/Ox.5E$wtc_qq"><field name="playbackMode">music.PlaybackMode.LoopingInBackground</field><value name="toPlay"><shadow type="soundExpression_builtinPlayableSoundEffect" id=",i[q@g`nwrB(lj6@qQs^"><field name="soundExpression">soundExpression.giggle</field></shadow></value><next><block type="basic_show_icon" id="QI5wGfOb!^l7ruk~[(!3"><field name="i">IconNames.Heart</field><next><block type="basic_show_icon" id="wck||D[T]{LeRerIHPmW"><field name="i">IconNames.Heart</field><next><block type="device_show_leds" id="[a:2?pJ3%+i:1CO=R/`P"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        . # # # . 
+        # # # # # 
+        . # . # .
+        `</field><next><block type="device_show_leds" id="H=Kzr1%i6[:@3H?U|[|3"><field name="LEDS">`
+        # . # . # 
+        . # # # . 
+        # # # # # 
+        . # # # . 
+        # . . . #
+        `</field><next><block type="device_show_leds" id="ja76$9;{DrvrQu^Lxr+9"><field name="LEDS">`
+        . # . # . 
+        # # # # # 
+        . # # # . 
+        # # # # # 
+        . # . # .
+        `</field><next><block type="device_show_leds" id="BpyBqX+f#YG~tU|CqWJ{"><field name="LEDS">`
+        # . # . # 
+        . # # # . 
+        # # # # # 
+        . # # # . 
+        # . . . #
+        `</field><next><block type="device_print_message" id="27b14cM6[-SQ$%kqY9MD"><value name="text"><shadow type="text" id="Yx8Mx$%eD5M$5=jM8pF$"><field name="TEXT">pat pat</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement></block><block type="device_button_event" id="rXh`,KophjPm1$=EMtQj" x="-165" y="486"><field name="NAME">Button.AB</field><statement name="HANDLER"><block type="basic_show_icon" id="6Vg|W4_G,dw8,t%hm_FE"><field name="i">IconNames.Diamond</field><next><block type="basic_show_icon" id="Syw{D4SL.aAc:3.Q!3BK"><field name="i">IconNames.SmallDiamond</field><next><block type="device_show_leds" id="fD,G},=;zCU[;^q4B%ol"><field name="LEDS">`
+        . . . # . 
+        . # . . # 
+        . . # . . 
+        # . . . # 
+        . # . # .
+        `</field><next><block type="device_print_message" id="xiW4BhB%oRL2p3*3tPCI"><value name="text"><shadow type="text" id="I{5=0_qO7e;-4|PC0Z$5"><field name="TEXT">good night...</field></shadow></value></block></next></block></next></block></next></block></statement></block></xml>
