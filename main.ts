@@ -8,7 +8,7 @@ input.onGesture(Gesture.Shake, function () {
     500,
     SoundExpressionEffect.None,
     InterpolationCurve.Linear
-    ), music.PlaybackMode.LoopingInBackground)
+    ), music.PlaybackMode.UntilDone)
     basic.showIcon(IconNames.Sad)
     basic.showIcon(IconNames.Confused)
     basic.showLeds(`
