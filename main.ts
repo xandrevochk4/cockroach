@@ -73,7 +73,7 @@ input.onButtonPressed(Button.AB, function () {
     basic.showString("good night...")
 })
 input.onButtonPressed(Button.B, function () {
-    music.play(music.builtinPlayableSoundEffect(soundExpression.giggle), music.PlaybackMode.LoopingInBackground)
+    music.play(music.builtinPlayableSoundEffect(soundExpression.giggle), music.PlaybackMode.InBackground)
     basic.showIcon(IconNames.Heart)
     basic.showIcon(IconNames.Heart)
     basic.showLeds(`
