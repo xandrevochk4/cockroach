@@ -7,7 +7,7 @@ def on_gesture_shake():
             500,
             SoundExpressionEffect.NONE,
             InterpolationCurve.LINEAR),
-        music.PlaybackMode.LOOPING_IN_BACKGROUND)
+        music.PlaybackMode.UNTIL_DONE)
     basic.show_icon(IconNames.SAD)
     basic.show_icon(IconNames.CONFUSED)
     basic.show_leds("""
@@ -76,7 +76,7 @@ input.on_button_pressed(Button.AB, on_button_pressed_ab)
 
 def on_button_pressed_b():
     music.play(music.builtin_playable_sound_effect(soundExpression.giggle),
-        music.PlaybackMode.LOOPING_IN_BACKGROUND)
+        music.PlaybackMode.IN_BACKGROUND)
     basic.show_icon(IconNames.HEART)
     basic.show_icon(IconNames.HEART)
     basic.show_leds("""
